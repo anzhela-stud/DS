@@ -98,3 +98,11 @@ footer p{width:100%;text-align:center;margin-top:16px}
 @media(max-width:1100px){body{grid-template-columns:260px minmax(0,1fr)}aside{padding:32px 20px}main{padding:154px 32px 48px}.demo{grid-template-columns:1fr;gap:32px}.thumb,.quad,.aa{display:none}}
 @media(max-width:760px){body{display:block}main{padding:32px 16px}.cards,.sets{grid-template-columns:1fr 1fr}.swatches,.swatches.grey{grid-template-columns:repeat(3,1fr)}.sets{grid-template-columns:1fr}.types{padding:20px}.types>div{grid-template-columns:1fr;gap:12px;padding:16px 0}.table{padding:16px;overflow-x:auto}.table>div{grid-template-columns:minmax(220px,1fr) 70px 80px}.d{font-size:32px}.hl{font-size:28px}h1{font-size:40px;line-height:48px}}
 .search .ic:last-child{display:none}
+/* Синяя левая плашка */
+aside{background:var(--b400);color:var(--g0)}
+aside .logo{color:var(--g0)}
+aside .mark b{background:var(--g0)}
+aside a[href]:hover{color:var(--g0);background:var(--b300);border-radius:10px}
+aside a[aria-current]{color:var(--g0);background:var(--b300);border-radius:10px;box-shadow:inset 4px 0 0 var(--g0)}
+aside .figma{color:var(--g0);border-color:var(--g0)}
+aside .figma[href]:hover{background:var(--b300);border-radius:30px}
