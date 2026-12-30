@@ -1,8 +1,8 @@
 :root{--b400:#0b1f6e;--b300:#102d9d;--b200:#3951ae;--b100:#7485c6;--b75:#9da9d7;--b50:#e7eaf5;
 --g400:#171717;--g300:#212121;--g100:#7e7e7e;--g75:#a4a4a4;--g60:#ddd;--g50:#e8e8e8;--g25:#f4f4f4;--g0:#fff;--r300:#ab1717}
 *{box-sizing:border-box;margin:0;padding:0}
-html{zoom:.9}
-body{font:400 16px/24px Roboto,sans-serif;color:var(--g400);background:var(--g0);display:grid;grid-template-columns:390px minmax(0,1fr);min-height:111vh}
+html{zoom:1}
+body{font:400 16px/24px Roboto,sans-serif;color:var(--g400);background:var(--g0);display:grid;grid-template-columns:390px minmax(0,1fr);min-height:100vh}
 a{color:inherit;text-decoration:none}ul{list-style:none}img{max-width:100%;display:block}
 aside{background:var(--g25);padding:50px 45px}
 .logo{display:flex;gap:14px;align-items:center;color:var(--b300);font-size:20px;line-height:24px}
